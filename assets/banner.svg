@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">이정아 데이터 의사결정 포트폴리오</title><desc id="desc">데이터에서 실행 가능한 의사결정으로. 데이터 처리, 최적화, 서비스 구현 경험.</desc>
+<rect width="1200" height="320" rx="20" fill="#12252e"/>
+<circle cx="1090" cy="85" r="160" fill="#193c43"/><circle cx="1060" cy="265" r="108" fill="#20524f"/>
+<path d="M850 242L920 155L1000 191L1090 102" fill="none" stroke="#a6d8c6" stroke-width="4"/>
+<g fill="#e4f3dd"><circle cx="850" cy="242" r="7"/><circle cx="920" cy="155" r="7"/><circle cx="1000" cy="191" r="7"/><circle cx="1090" cy="102" r="7"/></g>
+<g font-family="system-ui, -apple-system, 'Noto Sans KR', sans-serif">
+<text x="64" y="70" fill="#9aceb7" font-size="15" letter-spacing="3">JEONGA LEE · PORTFOLIO</text>
+<text x="64" y="139" fill="#f5f5eb" font-size="38" font-weight="700">데이터에서</text>
+<text x="64" y="192" fill="#f5f5eb" font-size="38" font-weight="700">실행 가능한 의사결정으로</text>
+<text x="64" y="262" fill="#b7cec9" font-size="19">DATA PROCESSING / OPTIMIZATION / SERVICE</text>
+</g></svg>
